@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Quiz Assessment</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Alpine.js -->
+    <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        /* Prevent Alpine elements from flashing before initialization */
+        [x-cloak] { display: none !important; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen pb-16" x-data="quizApp">
+
+    <!-- Pinned Progress Bar -->
+    <div class="fixed top-0 left-0 w-full z-50 bg-white shadow-sm border-b border-gray-200">
+        <div class="max-w-4xl mx-auto px-4 py-3 flex items-center justify-between">
+            <div class="font-semibold text-gray-700 text-sm whitespace-nowrap">
+                Progress: <span x-text="totalAnswered"></span> / <span x-text="questions.length"></span>
+            </div>
+            <div class="flex-1 mx-4 h-2.5 bg-gray-100 rounded-full overflow-hidden">
+                <div class="h-full bg-blue-600 rounded-full transition-all duration-500 ease-out" :style="`width: ${progressPercentage}%`"></div>
+            </div>
+            <button @click="resetProgress" class="text-xs font-semibold text-rose-600 hover:text-rose-700 transition-colors whitespace-nowrap">
+                Reset Progress
+            </button>
+        </div>
+    </div>
+
+    <!-- Main Content Layout -->
+    <div class="max-w-4xl mx-auto px-4 mt-24" x-cloak>
+        
+        <!-- Header & Category Filter -->
+        <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-8">
+            <h1 class="text-3xl font-bold tracking-tight text-gray-900">Quiz Assessment</h1>
+            
+            <div class="flex items-center gap-2">
+                <label for="category" class="text-sm font-medium text-gray-600 whitespace-nowrap">Category:</label>
+                <select id="category" x-model="selectedCategory" @change="currentPage = 1" class="border border-gray-300 rounded-lg text-sm px-3 py-2 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 shadow-sm cursor-pointer min-w-[150px]">
+                    <template x-for="cat in categories" :key="cat">
+                        <option :value="cat" x-text="cat"></option>
+                    </template>
+                </select>
+            </div>
+        </div>
+
+        <!-- Questions List Container -->
+        <div class="space-y-6">
+            <template x-for="(q, index) in paginatedQuestions" :key="q.id">
+                <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 md:p-8 transition-all relative">
+                    
+                    <!-- Question Header & Badges -->
+                    <div class="flex items-start gap-4 mb-6">
+                        <div class="flex-shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-blue-100 text-blue-600 font-bold text-sm" 
+                             x-text="(currentPage - 1) * itemsPerPage + index + 1"></div>
+                        <div class="flex-1 mt-0.5">
+                            <span x-show="q.category" class="inline-block px-2.5 py-0.5 rounded-full text-xs font-medium bg-gray-100 text-gray-600 mb-2" x-text="q.category"></span>
+                            <h2 class="text-lg md:text-xl font-semibold text-gray-900 leading-snug" x-text="q.question"></h2>
+                        </div>
+                    </div>
+
+                    <!-- Multiple Choice Options -->
+                    <div class="space-y-3 pl-0 md:pl-12">
+                        <template x-for="[optionKey, optionText] in Object.entries(q.options)" :key="optionKey">
+                            <button 
+                                @click="selectAnswer(q.id, optionKey, q.answer)"
+                                :disabled="!!answers[q.id]"
+                                :class="getButtonClass(q.id, optionKey)"
+                                class="w-full text-left px-5 py-3.5 rounded-lg border-2 transition-all duration-200 flex items-center justify-between group outline-none focus:ring-2 focus:ring-offset-1 focus:ring-blue-500"
+                            >
+                                <div class="flex items-center gap-3">
+                                    <!-- Key Letter Bubble (A, B, C...) -->
+                                    <span class="w-7 h-7 rounded flex items-center justify-center text-sm font-bold uppercase transition-colors" 
+                                          :class="getLetterBubbleClass(q.id, optionKey)"
+                                          x-text="optionKey"></span>
+                                    
+                                    <!-- Option Text -->
+                                    <span class="text-base text-gray-800 leading-relaxed font-medium" 
+                                          :class="{'opacity-60': answers[q.id] && answers[q.id].correct !== String(optionKey).toLowerCase() && answers[q.id].selected !== String(optionKey).toLowerCase()}" 
+                                          x-text="optionText"></span>
+                                </div>
+                                
+                                <!-- Feedback Icons (Checkmark / X) -->
+                                <div x-show="answers[q.id] && answers[q.id].correct === String(optionKey).toLowerCase()" class="text-emerald-500">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+                                    </svg>
+                                </div>
+                                <div x-show="answers[q.id] && answers[q.id].selected === String(optionKey).toLowerCase() && answers[q.id].selected !== answers[q.id].correct" class="text-rose-500">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                                    </svg>
+                                </div>
+                            </button>
+                        </template>
+                    </div>
+                </div>
+            </template>
+            
+            <!-- Empty State -->
+            <div x-show="paginatedQuestions.length === 0" class="text-center py-12 bg-white rounded-xl shadow-sm border border-gray-200">
+                <p class="text-gray-500 font-medium">No questions found in this category.</p>
+            </div>
+        </div>
+
+        <!-- Pagination Controls -->
+        <div class="mt-8 flex flex-col md:flex-row items-center justify-between gap-4 bg-white p-4 rounded-xl shadow-sm border border-gray-200">
+            <button 
+                @click="prevPage" 
+                :disabled="currentPage === 1"
+                class="px-5 py-2.5 rounded-lg border border-gray-300 text-gray-700 font-medium hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed transition-colors w-full md:w-auto text-sm"
+            >
+                ← Previous
+            </button>
+            
+            <div class="flex flex-wrap items-center justify-center gap-2">
+                <span class="text-sm text-gray-600 font-medium">Page</span>
+                <select x-model.number="currentPage" @change="window.scrollTo({ top: 0, behavior: 'smooth' })" class="border border-gray-300 rounded-lg text-sm px-2 py-1.5 bg-white focus:outline-none focus:ring-2 focus:ring-blue-500 cursor-pointer font-medium">
+                    <template x-for="p in totalPages" :key="p">
+                        <option :value="p" x-text="p"></option>
+                    </template>
+                </select>
+                <span class="text-sm text-gray-600 font-medium">of <span x-text="totalPages"></span></span>
+            </div>
+
+            <button 
+                @click="nextPage" 
+                :disabled="currentPage === totalPages"
+                class="px-5 py-2.5 rounded-lg border border-gray-300 text-gray-700 font-medium hover:bg-gray-50 disabled:opacity-40 disabled:cursor-not-allowed transition-colors w-full md:w-auto text-sm"
+            >
+                Next →
+            </button>
+        </div>
+
+    </div>
+
+    <!-- Application Logic -->
+    <script>
+        document.addEventListener('alpine:init', () => {
+            Alpine.data('quizApp', () => ({
+                questions: [],
+                categories: [],
+                selectedCategory: 'All',
+                currentPage: 1,
+                itemsPerPage: 10,
+                
+                // Track state of answered questions inside this object
+                // Schema: { questionId: { selected: 'a', correct: 'c', isCorrect: false } }
+                answers: {}, 
+
+                async init() {
+                    // 1. Recover persistent state from localStorage
+                    const savedState = localStorage.getItem('quizAppState');
+                    if (savedState) {
+                        try {
+                            const parsed = JSON.parse(savedState);
+                            this.answers = parsed.answers || {};
+                        } catch(e) {
+                            console.error("Failed to parse local storage", e);
+                        }
+                    }
+
+                    // 2. Fetch dataset
+                    try {
+                        const response = await fetch('questions_updated.json');
+                        const data = await response.json();
+                        this.questions = data.questions || [];
+                        
+                        // 3. Auto-extract unique categories mapping
+                        const cats = new Set();
+                        this.questions.forEach(q => {
+                            if (q.category) {
+                                cats.add(q.category);
+                            }
+                        });
+                        this.categories = ['All', ...Array.from(cats).sort()];
+                    } catch (error) {
+                        console.error("Failed to load questions_updated.json:", error);
+                        alert("Could not load the question bank file. Make sure 'questions_updated.json' is present in the same directory and hosted dynamically.");
+                    }
+                },
+
+                // Filters data based on dropdown selection
+                get filteredQuestions() {
+                    if (this.selectedCategory === 'All') return this.questions;
+                    return this.questions.filter(q => q.category === this.selectedCategory);
+                },
+
+                // Math bounds on total pages dynamically updating
+                get totalPages() {
+                    return Math.max(1, Math.ceil(this.filteredQuestions.length / this.itemsPerPage));
+                },
+
+                // Slice data set for pagination view
+                get paginatedQuestions() {
+                    const start = (this.currentPage - 1) * this.itemsPerPage;
+                    return this.filteredQuestions.slice(start, start + this.itemsPerPage);
+                },
+
+                // Percentage used inside inline styling logic for progress bar
+                get progressPercentage() {
+                    if (this.questions.length === 0) return 0;
+                    return (Object.keys(this.answers).length / this.questions.length) * 100;
+                },
+
+                get totalAnswered() {
+                    return Object.keys(this.answers).length;
+                },
+
+                // Logic run when clicking a multiple choice option
+                selectAnswer(questionId, selectedOption, correctAnswer) {
+                    if (this.answers[questionId]) return; // Block double-clicks
+
+                    const isCorrect = String(selectedOption).toLowerCase() === String(correctAnswer).toLowerCase();
+                    
+                    this.answers[questionId] = {
+                        selected: String(selectedOption).toLowerCase(),
+                        correct: String(correctAnswer).toLowerCase(),
+                        isCorrect: isCorrect
+                    };
+
+                    // Save state
+                    localStorage.setItem('quizAppState', JSON.stringify({ answers: this.answers }));
+                },
+
+                nextPage() {
+                    if (this.currentPage < this.totalPages) {
+                        this.currentPage++;
+                        this._scrollToTop();
+                    }
+                },
+
+                prevPage() {
+                    if (this.currentPage > 1) {
+                        this.currentPage--;
+                        this._scrollToTop();
+                    }
+                },
+
+                _scrollToTop() {
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                },
+
+                // Wipes local storage completely alongside Vue context state
+                resetProgress() {
+                    if (confirm("Are you sure you want to reset your progress? This will delete all your saved answers!")) {
+                        this.answers = {};
+                        localStorage.removeItem('quizAppState');
+                        this.currentPage = 1;
+                        this.selectedCategory = 'All';
+                    }
+                },
+                
+                // Computed Button CSS Classes to drive visual feedback automatically
+                getButtonClass(questionId, optionKey) {
+                    const keyString = String(optionKey).toLowerCase();
+                    
+                    if (!this.answers[questionId]) {
+                        return 'bg-white border-gray-200 hover:border-blue-500 hover:bg-blue-50 text-gray-700 cursor-pointer shadow-sm';
+                    }
+
+                    const answer = this.answers[questionId];
+                    
+                    if (answer.correct === keyString) {
+                        return 'bg-emerald-50 border-emerald-500 text-emerald-900 cursor-default shadow';
+                    }
+                    if (answer.selected === keyString && answer.selected !== answer.correct) {
+                        return 'bg-rose-50 border-rose-500 text-rose-900 cursor-default shadow';
+                    }
+                    return 'bg-gray-50 border-gray-100 text-gray-400 cursor-not-allowed';
+                },
+
+                // Specific Tailwind feedback classes for the (A,B,C) Bubble 
+                getLetterBubbleClass(questionId, optionKey) {
+                    const keyString = String(optionKey).toLowerCase();
+
+                    if (!this.answers[questionId]) {
+                        return 'bg-gray-100 text-gray-600 group-hover:bg-blue-100 group-hover:text-blue-700';
+                    }
+
+                    const answer = this.answers[questionId];
+
+                    if (answer.correct === keyString) {
+                        return 'bg-emerald-200 text-emerald-800';
+                    }
+                    if (answer.selected === keyString && answer.selected !== answer.correct) {
+                        return 'bg-rose-200 text-rose-800';
+                    }
+                    return 'bg-gray-100 text-gray-400';
+                }
+            }));
+        });
+    </script>
+</body>
+</html>

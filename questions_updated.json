@@ -1,0 +1,3591 @@
+{
+    "questions": [
+        {
+            "id": 1,
+            "question": "1. Which of the following is not a publication containing important navigation",
+            "options": {
+                "a": "AIP",
+                "b": "AIC",
+                "c": "ATC"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 2,
+            "question": "2. ETA is an abbreviation for:",
+            "options": {
+                "a": "Estimated time of arrival",
+                "b": "Elapsed time airborne",
+                "c": "Estimated time and altitude"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 3,
+            "question": "3. The aeronautical abbreviation \"FIR\" means:",
+            "options": {
+                "a": "Flight Information Region",
+                "b": "Flight Information Route",
+                "c": "Flight Instrument Rules",
+                "d": "Following Instrument Rules"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 4,
+            "question": "4. Give the correct abbreviation for International Civil Aviation Organisation:",
+            "options": {
+                "a": "ICIO",
+                "b": "IAO",
+                "c": "ICAO"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 5,
+            "question": "5. IMC Means:",
+            "options": {
+                "a": "Instruments Must be Calibrated",
+                "b": "Instructions Must be Complied with",
+                "c": "Instrument Meteorological Conditions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 6,
+            "question": "6. Give the correct abbreviation for Megahertz (answers are case sensitive):",
+            "options": {
+                "a": "MZH",
+                "b": "MHz",
+                "c": "MHZ"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 7,
+            "question": "7. Give the correct abbreviation for Notice to Airmen:",
+            "options": {
+                "a": "NOTAM",
+                "b": "NOTA",
+                "c": "NOTAIR"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 8,
+            "question": "8. The abbreviation \u201cRCF\u201d means:",
+            "options": {
+                "a": "Radio Callsign Fix",
+                "b": "Radio Communication Failure",
+                "c": "Radio Communication Field"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 9,
+            "question": "9. The abbreviation \u201cRT\u201d means:",
+            "options": {
+                "a": "Radio Transmitter",
+                "b": "Radio Telephony",
+                "c": "Radio Telecommunication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 10,
+            "question": "10. Give the correct abbreviation for Runway:",
+            "options": {
+                "a": "RWY",
+                "b": "RNWY",
+                "c": "RW"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 11,
+            "question": "11. The abbreviation for DGCA is?",
+            "options": {
+                "a": "Director General of Civil Aviation",
+                "b": "Directorate General of Civil Aviation",
+                "c": "Neither A nor B above are correct"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 12,
+            "question": "12. Give the correct abbreviation for Coordinated Universal Time:",
+            "options": {
+                "a": "CUT",
+                "b": "UCT",
+                "c": "UTC"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 13,
+            "question": "13. Give the correct abbreviation for Ultra high frequency:",
+            "options": {
+                "a": "ULTHF",
+                "b": "UF",
+                "c": "UHF"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 14,
+            "question": "14. Give the correct abbreviation for Very high frequency",
+            "options": {
+                "a": "VHF",
+                "b": "HVF",
+                "c": "VERF"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 15,
+            "question": "15. What are the requirements to operate radio transmitting equipment over the",
+            "options": {
+                "a": "The radio station and the operator need to be licensed in the state where the aircraft",
+                "b": "The radio station needs to be licensed in the state where the aircraft is registered",
+                "c": "The operator needs to be licensed in the state where the aircraft is registered"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 16,
+            "question": "16. Must a radio, when fitted in an aircraft, also have a licence?",
+            "options": {
+                "a": "No, since the pilot's radio licence covers the aircraft radio as well.",
+                "b": "Yes, since every radio which can transmit requires a radio licence.",
+                "c": "No, since radios have licences when they are built."
+            },
+            "answer": "B"
+        },
+        {
+            "id": 17,
+            "question": "17. In which information source would you find information about the radio licence",
+            "options": {
+                "a": "AIP",
+                "b": "AIC",
+                "c": "CAR"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 18,
+            "question": "18. In which information manual would you find information about airfield runways,",
+            "options": {
+                "a": "AIP",
+                "b": "AIC",
+                "c": "NOTAMs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 19,
+            "question": "19. Indian airspace is divided up into:",
+            "options": {
+                "a": "FIRs",
+                "b": "Control centres",
+                "c": "A single FIR containing various sectors"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 20,
+            "question": "20. How many FIRs do we have in India?",
+            "options": {
+                "a": "3",
+                "b": "4",
+                "c": "5"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 21,
+            "question": "21. What are the different classes of airspace found in India?",
+            "options": {
+                "a": "A, B, C, D, E, F, G",
+                "b": "A, B, C, D and G",
+                "c": "C, D, E, F and G"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 22,
+            "question": "22. Which of the following would be classified as Class G airspace?",
+            "options": {
+                "a": "All controlled airspace FL100 and above",
+                "b": "All uncontrolled airspace below FL100",
+                "c": "Uncontrolled airspace where flight information service is received"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 23,
+            "question": "23. The definition of \"Classes of airspace\" within India can be found in:",
+            "options": {
+                "a": "The AIP",
+                "b": "The Aircraft Rules, 1937",
+                "c": "AICs"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 24,
+            "question": "24. Which type of airspace do the following rules apply to:",
+            "options": {
+                "a": "Class C",
+                "b": "Class D",
+                "c": "Class E"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 25,
+            "question": "25. When may you begin your descent for an airfield while within a TMA?",
+            "options": {
+                "a": "After you have notified ATC of your intentions",
+                "b": "After passing the 'top of descent' point on your flight plan",
+                "c": "After clearance has been requested and obtained"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 26,
+            "question": "26. Class D airspace is controlled airspace, where:",
+            "options": {
+                "a": "All VFR flights are subject to ATC control",
+                "b": "IFR flights are given traffic information of VFR flights",
+                "c": "All of the above are correct"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 27,
+            "question": "27. The following classes of airspace are being considered for future implementation in India:",
+            "options": {
+                "a": "A, B, C, D, E",
+                "b": "A, B",
+                "c": "A, B, D, F, G"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 28,
+            "question": "28. Which airspace has the following separation rules?",
+            "options": {
+                "a": "Class G",
+                "b": "Class E",
+                "c": "Class F"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 29,
+            "question": "29. When an aircraft has been intercepted and cannot communicate in a common language, which",
+            "options": {
+                "a": "UNABLE",
+                "b": "IMPOSSIBLE",
+                "c": "CAN NOT"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 30,
+            "question": "30. The pilot in command of an aircraft:",
+            "options": {
+                "a": "must comply immediately with all instructions received from ATC",
+                "b": "responsible only if he is the pilot flying",
+                "c": "may deviate from air regulations for safety reasons"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 31,
+            "question": "31. Select the correct abbreviation for the following airspace:",
+            "options": {
+                "a": "CTR",
+                "b": "TMA",
+                "c": "CTA"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 32,
+            "question": "32. A controlled airspace extending upwards from the surface of the earth to a",
+            "options": {
+                "a": "an Air Traffic Zone, or a CTR",
+                "b": "a CTA",
+                "c": "a TMA"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 33,
+            "question": "33. Give the minimum lateral limits of a CTR:",
+            "options": {
+                "a": "10 nm",
+                "b": "5 nm in the directions from which approaches may be made",
+                "c": "5 nm in directions from which airspace departures can be made"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 34,
+            "question": "34. Which of the following airspaces are all controlled?",
+            "options": {
+                "a": "ATA, ADR, ADA, TMA",
+                "b": "TMA, CTR, CTA, AWY",
+                "c": "TMA, FIR, CTR, AWY"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 35,
+            "question": "35. Select the correct abbreviation for the following airspace: A controlled airspace",
+            "options": {
+                "a": "CTR",
+                "b": "TMA",
+                "c": "ATZ"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 36,
+            "question": "36. A Control Area (CTA) is defined as follows:",
+            "options": {
+                "a": "A controlled airspace extending upwards from a height of 1000 feet above the earth",
+                "b": "A controlled airspace extending upwards from a specified limit above the earth",
+                "c": "A controlled airspace extending upwards from the surface of the earth to a specified"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 37,
+            "question": "37. Which of the following statements is correct?",
+            "options": {
+                "b": "the base of a Control Zone will not be lower than 700 ft AGL",
+                "c": "Control Area can begin at ground level and will extend vertically to a specified"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 38,
+            "question": "38. What is minimum height AGL for the base of a CTA?",
+            "options": {
+                "a": "100m (350 ft)",
+                "b": "150m (500 ft)",
+                "c": "200m (700 ft)"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 39,
+            "question": "39. On an airway route, if the designator B precedes the route number, this route is:",
+            "options": {
+                "a": "Limited to RVSM traffic only",
+                "b": "A designator to indicate a regional route",
+                "c": "Requires two radio communication"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 40,
+            "question": "40. A control area or portion thereof established in the form of a corridor equipped",
+            "options": {
+                "a": "a terminal manoeuvring area",
+                "b": "an airway",
+                "c": "a SVFR entry/exit corridor"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 41,
+            "question": "41. On an aeronautical chart, the Letters G254F means:",
+            "options": {
+                "a": "G254F is an advisory air route",
+                "b": "G254F is a flight information route",
+                "c": "G245F is limited to IFR flights only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 42,
+            "question": "42. Airspace labelled as VAD, denotes:",
+            "options": {
+                "a": "Descend below 1000 AGL and continue on your flight path",
+                "b": "Comply with the VAD-35 restriction and broadcast your position on the appropriate",
+                "c": "Contact ATC for permission to route through the VAD-35 airspace"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 44,
+            "question": "44. What type of airspace may only be entered with special permission?",
+            "options": {
+                "a": "Prohibited",
+                "b": "Danger",
+                "c": "Restricted"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 45,
+            "question": "45. While on a VFR flight, the chart indicates an airspace VEP-3 ahead, what will your actions be?",
+            "options": {
+                "a": "Contact ATC for permission to route through the VEP-3 airspace",
+                "b": "Comply with the VEP-3 restriction and broadcast your position on the appropriate",
+                "c": "Arrange your flight path to avoid the VEP-3 airspace both horizontally and vertically"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 46,
+            "question": "46. An airspace called VAP-2 indicates a restriction of AGL to 7600\u2019, you may:",
+            "options": {
+                "a": "Fly through the airspace and broadcast your intentions",
+                "b": "Fly over the airspace provided you are flying higher than 7600\u2019 AMSL",
+                "c": "Fly through the airspace provided you tell ATC what you are doing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 47,
+            "question": "47. The basic air traffic services are:",
+            "options": {
+                "a": "Control service, Advisory service, Information service, Alerting service",
+                "b": "ATC, FIS, AIS, AFIS",
+                "c": "ATC, Advisory ATC"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 48,
+            "question": "48. Which condition is required so that an aerodrome may be considered controlled?",
+            "options": {
+                "a": "The aerodrome shall be located within a Control Zone (CTR) and provided with a",
+                "b": "The aerodrome shall be located within a controlled airspace",
+                "c": "The aerodrome shall be provided with a Control Tower providing ATC service"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 49,
+            "question": "49. Air Traffic Service Unit means:",
+            "options": {
+                "a": "Flight Information Centres and Air Services reporting offices",
+                "b": "Air Traffic Control units and Flight Information Centres",
+                "c": ". Air Traffic Control units, Flight Information Centres or Air Services reporting offices"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 50,
+            "question": "50. Air traffic control service is provided for the purpose of:",
+            "options": {
+                "a": "to expedite and maintain an orderly flow of traffic",
+                "b": "to ensure that all flights arrive on time",
+                "c": "to ensure all flights depart on time"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 52,
+            "question": "52. An airspace is marked as TRA950(A). This means that the airspace is:",
+            "options": {
+                "a": "A temporary restricted airspace reserved for future use",
+                "b": "A temporary reserved airspace in Chennai FIR",
+                "c": "A temporary reserved airspace reserved for future use"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 53,
+            "question": "53. Aerodrome control shall be responsible for issuing information and instructions",
+            "options": {
+                "a": "A safe, orderly and expeditious flow of air traffic",
+                "b": "A SVFR service by day and by night",
+                "c": "An advisory service to VFR, IFR and SVFR flights"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 54,
+            "question": "54. What are the three main Air Traffic Services?",
+            "options": {
+                "a": "Air Traffic Advisories, Flight Information Services, Alerting Services",
+                "b": "Control Service, Information Service, Alerting Service",
+                "c": "Area Control, Tower Control, Approach Control"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 55,
+            "question": "55. Flight Information Region (FIR) is an airspace within which the following services",
+            "options": {
+                "a": "Flight Information Service, Alerting Service and Advisory Service",
+                "b": "Flight Information Service and Alerting Service",
+                "c": "Flight Information Service only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 56,
+            "question": "56. What is the callsign for the 'Aerodrome Control' unit or service?",
+            "options": {
+                "a": "CONTROL",
+                "b": "AERODROME",
+                "c": "TOWER"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 57,
+            "question": "57. The function of an aerodrome control service includes the object of preventing",
+            "options": {
+                "a": "Aircraft flying in the aerodrome traffic circuit, taking off and landing",
+                "b": "Aircraft & vehicles operating on the manoeuvring area",
+                "c": "All of the above"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 58,
+            "question": "58. Which of the following statements concerning FIS is false:",
+            "options": {
+                "a": "FIS will include information concerning weather conditions reported or forecast at",
+                "b": "FIS will include information concerning collision hazards to aircraft operating in",
+                "c": "FIS will include information concerning unmanned free balloons, and concerning changes in the"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 59,
+            "question": "59. Advisory services can give:",
+            "options": {
+                "a": "Information on other traffic",
+                "b": "Clearances",
+                "c": "Radar separation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 60,
+            "question": "60. Which one of the following is correct?",
+            "options": {
+                "a": "You can use IMC in VFR and IFR",
+                "b": "You can fly under IFR in both VMC and IMC",
+                "c": "You can fly under VFR in both VMC and IMC"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 61,
+            "question": "61. On approaching your destination on a VFR flight, you receive the latest weather",
+            "options": {
+                "a": "Yes",
+                "b": "No",
+                "c": "Information insufficient to make a decision"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 62,
+            "question": "62. The term Ceiling means:",
+            "options": {
+                "a": "The height above the ground of the base of the lowest layer of cloud below 10000\u2019",
+                "b": "The height above the ground of the base of the cloud below 20000\u2019 covering more",
+                "c": "The height above the ground or water of the base of the lowest layer of cloud below"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 63,
+            "question": "63. If the QNH reading of an aircraft is correctly set to 1017 while it is on the ground",
+            "options": {
+                "a": "4501 feet",
+                "b": "4381 feet",
+                "c": "4721 feet"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 64,
+            "question": "64. The International Standard Atmospheric Pressure Setting is:",
+            "options": {
+                "a": "1013.25 Mb",
+                "b": "1013 hPa",
+                "c": "1013.2 hPa"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 65,
+            "question": "65. Which altimeter setting lets your altimeter indicate ALTITUDE?",
+            "options": {
+                "a": "QNH",
+                "b": "QFE",
+                "c": "QNE"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 66,
+            "question": "66. Select the correct height reference when 1013.2 hPa is set in the sub-scale window",
+            "options": {
+                "a": "Flight level",
+                "b": "Altitude above MSL",
+                "c": "Height AGL"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 67,
+            "question": "67. Which altimeter setting lets your altimeter indicate HEIGHT?",
+            "options": {
+                "a": "QNE",
+                "b": "QNH",
+                "c": "QFE"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 68,
+            "question": "68. What is the definition of the term HEIGHT?",
+            "options": {
+                "a": "The vertical distance between sea level and a point in space",
+                "b": "The vertical distance between ground level and a point in space",
+                "c": "The vertical distance between sea level and a point on the earth\u2019s surface"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 69,
+            "question": "69. What will the altimeter show when QFE is set?",
+            "options": {
+                "a": "Flight level",
+                "b": "Pressure Altitude",
+                "c": "Height above aerodrome elevation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 70,
+            "question": "70. Which altimeter setting lets your altimeter indicate FLIGHT LEVELS?",
+            "options": {
+                "a": "QNH",
+                "b": "QFE",
+                "c": "1013.2 hPa"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 71,
+            "question": "71. Flight Level Zero could be said to be located where?",
+            "options": {
+                "a": "At the 1013.2 hPa level",
+                "b": "Zero feet above mean sea level",
+                "c": "1000 feet above the highest obstacle located within 500 feet of the aircraft"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 72,
+            "question": "72. In the climb, when you pass the TRANSITION ALTITUDE, what do you set up on",
+            "options": {
+                "a": "1013.2 hPa",
+                "b": "QNH",
+                "c": "QFE"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 73,
+            "question": "73. Select the correct abbreviation, provided by ATC to a pilot at a manned",
+            "options": {
+                "a": "QNH",
+                "b": "QFE",
+                "c": "QNE"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 74,
+            "question": "74. The lowest Transition Altitude in India is:",
+            "options": {
+                "a": "2000 ft",
+                "b": "3000 ft",
+                "c": "4000 ft"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 75,
+            "question": "75. The transition level:",
+            "options": {
+                "a": "is published on the approach and landing chart for each aerodrome",
+                "b": "will be passed to aircraft by ATS units",
+                "c": "is calculated by the Pilot-in-Command"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 76,
+            "question": "76. On the descent to a controlled aerodrome, when you pass the TRANSITION LEVEL, what do",
+            "options": {
+                "a": "1013.2 hPa",
+                "b": "QNH",
+                "c": "QFE"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 77,
+            "question": "77. Which of the following statements is true?",
+            "options": {
+                "a": "An aircraft\u2019s height is expressed as a Flight Level once it has passed the Transition",
+                "b": "An aircraft\u2019s height is expressed as a Flight Level once it has passed the Transition",
+                "c": "An aircraft\u2019s height is expressed as a Flight Level once it has passed the Transition"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 78,
+            "question": "78. To which track does the semi-circular rule apply?",
+            "options": {
+                "a": "True",
+                "b": "Magnetic",
+                "c": "Compass"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 79,
+            "question": "79. In which of the following instances does the semi-circular rule not apply:",
+            "options": {
+                "a": "Traffic operating above FL195 in controlled airspace",
+                "b": "Traffic flying in controlled airspace at 5000 ft AGL",
+                "c": "Traffic flying VFR at a height of less than 1500 ft AGL"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 80,
+            "question": "80. Above which height must you fly a semi-circular flight level?",
+            "options": {
+                "a": "1000 feet",
+                "b": "1500 feet",
+                "c": "3000 feet"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 81,
+            "question": "81. The compliance with the semi-circular rule is only applicable to aircraft flying on",
+            "options": {
+                "a": "True",
+                "b": "False",
+                "c": "Only applicable in controlled airspace"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 82,
+            "question": "82. A flight plan is filed to fly a magnetic track of 355 deg, The pilot files at FL085,",
+            "options": {
+                "a": "Fly a magnetic heading of 002 and climb or descend to FL095 or FL075",
+                "b": "Fly a magnetic heading of 002 and climb or descend to FL100 or FL080",
+                "c": "Fly a magnetic heading of 002 and maintain FL085"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 83,
+            "question": "83. On a flight from Mumbai directly to Pune on a magnetic track of 100\u00b0, the correct FL for a VFR",
+            "options": {
+                "a": "FL075",
+                "b": "FL120",
+                "c": "FL200"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 84,
+            "question": "84. At which of the following fight levels could an aircraft flying VFR on a magnetic",
+            "options": {
+                "a": "FL070",
+                "b": "FL085",
+                "c": "FL075"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 85,
+            "question": "85. When should a flight plan be filed?",
+            "options": {
+                "a": "International flights and public transport flights.",
+                "b": "Flights conducted in controlled and advisory airspace with some exceptions.",
+                "c": "All of the above"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 86,
+            "question": "86. Which of the following is one of the requirements for the mandatory filing of a",
+            "options": {
+                "a": "Any international flight",
+                "b": "A private flight with passengers on board",
+                "c": "Any flight with more than one person on board"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 87,
+            "question": "87. A flight plan shall be submitted by the latest:",
+            "options": {
+                "a": "30 minutes prior to departure",
+                "b": "10 minutes prior to departure",
+                "c": "60 minutes prior to departure"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 88,
+            "question": "88. Who would you phone to file a flight plan?",
+            "options": {
+                "a": "Your chief pilot",
+                "b": "The nearest ATS unit",
+                "c": "Airports Authority of India"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 89,
+            "question": "89. An ATS flight plan needs to be amended or ATC needs to be notified in flight when:",
+            "options": {
+                "a": "ETA changes by 2 minutes or more",
+                "b": "TAS changes by 2% or less",
+                "c": "TAS changes by 3% or more"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 90,
+            "question": "90. How is a flight plan closed when landing at an uncontrolled airfield?",
+            "options": {
+                "a": "The pilot must notify ATS immediately after landing.",
+                "b": "The Pilot must send an email to ATS sometime during the evening after landing",
+                "c": "The company/pilot must compile a list of all confirmed landings at the end of each"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 91,
+            "question": "91. You are on a flight from a controlled airfield to an unmanned airfield with a flight plan",
+            "options": {
+                "a": "Take no action as you are landing at an unmanned airfield",
+                "b": "Take no action as ATC will see your transponder go off when you shut down the",
+                "c": "Contact ATC by any means possible to close your flight plan."
+            },
+            "answer": "C"
+        },
+        {
+            "id": 92,
+            "question": "92. Which mandatory item must be included in an ATS Flight Plan which is filed prior",
+            "options": {
+                "a": "The co-pilot\u2019s name",
+                "b": "The route to be followed",
+                "c": "The aircraft\u2019s indicated airspeed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 93,
+            "question": "93. Is the Radio call sign of the aircraft inserted in the flight plan?",
+            "options": {
+                "a": "Yes",
+                "b": "No",
+                "c": "Yes, but only if the radio call sign is the same as the aircraft registration"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 94,
+            "question": "94. With regard to \u201cFlight Rules\u201d in a flight plan \u2013 what does \u2018V\u2019 stand for?",
+            "options": {
+                "a": "VFR",
+                "b": "VOR",
+                "c": "VMC"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 95,
+            "question": "95. The symbol Y in field 8 Flight rules indicates?",
+            "options": {
+                "a": "Yes, the flight is to be conducted according to VFR flight rules",
+                "b": "The flight will first be conducted under VFR flight rules then at a point continue at an",
+                "c": "The flight will first be conducted under IFR flight rules then at a point continue at a"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 96,
+            "question": "96. A student pilot is filing an ATS flight plan for a solo cross country flight. Select",
+            "options": {
+                "a": "N for navigation flight",
+                "b": "X for solo student navigation and RMK/solo student navigation exercise in field 18",
+                "c": "G for general aviation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 97,
+            "question": "97. An instructor and student will be conducting a training flight. Which letter will be",
+            "options": {
+                "a": "G for general aviation",
+                "b": "S for student flight",
+                "c": "M for mandatory training"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 98,
+            "question": "98. On a flight plan under the category \u2018type of flight\u2019, what does S stand for?",
+            "options": {
+                "a": "Scheduled Air Transport",
+                "b": "Search and rescue is available",
+                "c": "Civilian Flight"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 99,
+            "question": "99. The letter \u201cG\u201d entered into Item 8 (type of flight) of an ATS flight plan represents:",
+            "options": {
+                "a": "Ground monitoring",
+                "b": "General Aviation",
+                "c": "GPS"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 100,
+            "question": "100. You are flying an experimental aircraft, a Kitfox 22 that does not have an ICAO",
+            "options": {
+                "a": "KFOX22",
+                "b": "ZZZZ and insert RMK/Kitfox 22 in field 18",
+                "c": "ZZZZ and insert TYP/Kitfox 22 in field 18"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 101,
+            "question": "101. The letter L is written in the wake turbulence box of a flight plan form when the",
+            "options": {
+                "a": "20,000 kg",
+                "b": "7,000 kg",
+                "c": "5,700 kg"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 102,
+            "question": "102. Wake turbulence separation minima are based on the grouping of aircraft.",
+            "options": {
+                "a": "Aircraft types 7000 kg or less",
+                "b": "Aircraft types more than 7000 kg but less than 17000 kg",
+                "c": "Aircraft types less than 136000 kg but more than 7000 kg"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 103,
+            "question": "103. The equipment on board you aircraft is: VHF RT/F, VOR, ILS and mode C",
+            "options": {
+                "a": "S/C",
+                "b": "VH OL/C",
+                "c": "VOL/C"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 104,
+            "question": "104. An aircraft is equipped with the following communication and navigation",
+            "options": {
+                "a": "SDG/C",
+                "b": "VOIDG/C",
+                "c": "VLDX/C"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 105,
+            "question": "105. If you enter VOF/C under Item 10a and 10b on a flight plan, then you are stating",
+            "options": {
+                "a": "VHF, VOR, ADF, Mode C transponder",
+                "b": "VOR, ADF, Mode C transponder",
+                "c": "Standard equipment and Mode C transponder"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 106,
+            "question": "106. The letter \"G\" entered into Item 10 of an ATS flight plan represents:",
+            "options": {
+                "a": "Ground monitoring",
+                "b": "GNSS",
+                "c": "GPS"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 107,
+            "question": "107. What must be entered into item 13 (departure aerodrome and time) of an ICAO",
+            "options": {
+                "a": "Take-off time in local time",
+                "b": "Take-off time in UTC",
+                "c": "Off-block time in UTC"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 108,
+            "question": "108. The planned cruising speed for the first leg or all of the cruising portion of the",
+            "options": {
+                "a": "indicated air speed (IAS)",
+                "b": "estimated ground speed (G/S)",
+                "c": "true air speed (TAS)"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 109,
+            "question": "109. When completing an ATS flight plan, Item 15 requires the cruising speed to be",
+            "options": {
+                "a": "O",
+                "b": "N",
+                "c": "K"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 110,
+            "question": "110. An aircraft flying on a westerly track wants to fly at FL105, at a speed of 190 kts.",
+            "options": {
+                "a": "N0155 A105",
+                "b": "N190 FL105",
+                "c": "N0190 F105"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 111,
+            "question": "111.You have filed a VFR flight plan. What do you put in field 16 (total estimated",
+            "options": {
+                "a": "Time from startup clearance to overhead the destination",
+                "b": "Time from take off to overhead the destination",
+                "c": "Time from take off to landing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 112,
+            "question": "112. You are planning a flight from Indore to Bengaluru, the distance is 260 NM",
+            "options": {
+                "a": "EET 0236 Endurance 0345",
+                "b": "EET 0256 Endurance 0345",
+                "c": "EET 0230 Endurance 0375"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 113,
+            "question": "113. If no ICAO identifier has been attributed to an alternate airport (box 16) of a flight",
+            "options": {
+                "a": "write XXXX in box 16 and indicate in box 18 (additional information) ALTN/followed",
+                "b": "write ZZZZ in box 16 and indicate in box 18 (additional information ALTN/followed by",
+                "c": "write XXXX in box 16 and indicate in box 18 (additional information) DEGT/followed"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 114,
+            "question": "114. You are not sure of the number of passengers on the flight, the correct entry in",
+            "options": {
+                "a": "To be Told later (TBL)",
+                "b": "To be notified (TBN)",
+                "c": "To be advised (TBA)"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 115,
+            "question": "115. In field 19, the emergency radio equipment R/ ELBA refers to",
+            "options": {
+                "a": "The emergency locator transmitter (ELT) fitted to the aircraft.",
+                "b": "The emergency tracking radio equipment located on the island of ELBA",
+                "c": "A portable Emergency Locator Beacon carried by the pilot or crew"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 116,
+            "question": "116. Your aircraft is equipped with emergency VHF radio, along with life jackets which have lights",
+            "options": {
+                "a": "VHF and Lights, Fluorescent, VHF",
+                "b": "VHF and Lights, VHF",
+                "c": "UHF, ELB and Fluorescent, VHF, UHF"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 117,
+            "question": "117. In a flight plan, what do you do with the letter D if there are no Dinghies carried?",
+            "options": {
+                "a": "Rub out the \u2018D\u2019",
+                "b": "Cross out the \u2018D\u2019",
+                "c": "Circle the \u2018D\u2019"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 118,
+            "question": "118. In field 19 under remarks, the annotation FAK and Strips means:",
+            "options": {
+                "a": "First aid kit and bandage strips",
+                "b": "First Aid kit and signalling strips",
+                "c": "Fire and emergency Kit and signalling strips"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 119,
+            "question": "119. A radio operator referring to an aircraft with the registration VT-MAV would refer",
+            "options": {
+                "a": "Victor Tango Maverick Alpha Victor",
+                "c": "Victor Tango Mike Alpha Victor"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 120,
+            "question": "120. The number 22056 is pronounced phonetically as:",
+            "options": {
+                "a": "Two two thousand and fife six",
+                "b": "Too too tousand and fife six",
+                "c": "Too too zeroh fife six"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 121,
+            "question": "121. An altitude of 1500\u2019 is pronounced phonetically as:",
+            "options": {
+                "a": "Wun thousand five hundred",
+                "b": "Wun tousand fife hundred",
+                "c": "Wun tousand five hundred"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 122,
+            "question": "122. Zulu time is:",
+            "options": {
+                "a": "A name for Greenwich mean time, or universal time",
+                "b": "A name for the time stated by the Zulu Tribe",
+                "c": "A name for the local time in Zululand, South Africa"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 123,
+            "question": "123. Convert the following times from IST to UTC: 17:00; 6pm;",
+            "options": {
+                "a": "1700; 1400; 0200; 1100; 1030",
+                "b": "1700; 1800; 0400; 1300; 1230",
+                "c": "1130; 1230; 2230; 0730; 0700",
+                "d": "1130; 0030; 0200; 1100; 1030"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 124,
+            "question": "124. If the time is four o\u2019clock in the morning in India how would this be",
+            "options": {
+                "a": "2230 UTC",
+                "b": "0400 UTC",
+                "c": "1030 UTC"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 125,
+            "question": "125. What does QNE indicate?",
+            "options": {
+                "a": "Height above airfield elevation",
+                "b": "Height above the 1013.2 hPa pressure level",
+                "c": "Altitude above mean sea level"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 126,
+            "question": "126. What does the abbreviation 'QDR' mean?",
+            "options": {
+                "a": "True bearing to a station.",
+                "b": "Magnetic bearing from a station.",
+                "c": "Magnetic bearing to a station."
+            },
+            "answer": "B"
+        },
+        {
+            "id": 127,
+            "question": "127. What does 'QTE' mean?",
+            "options": {
+                "a": "True bearing from a station",
+                "b": "True bearing to a station",
+                "c": "Magnetic bearing from a station"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 128,
+            "question": "128. Under what condition may a pilot abbreviate his or her callsign when speaking to",
+            "options": {
+                "a": "If the controller has first abbreviated the callsign and there is no ambiguity with",
+                "b": "If there is no other aircraft on that frequency who could use the same abbreviation.",
+                "c": "On any radio call"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 129,
+            "question": "129. While doing a radio check on your pre-flight, you must use the words:",
+            "options": {
+                "a": "\"Signal check\"",
+                "b": "\"Radio check\"",
+                "c": "\"Pre-flight check\""
+            },
+            "answer": "B"
+        },
+        {
+            "id": 130,
+            "question": "130. A radio station reporting your radio signal as strength 3, means your signal is:",
+            "options": {
+                "a": "Readable now and then",
+                "b": "Readable but with difficulty",
+                "c": "Readable"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 131,
+            "question": "131. Which is the correct order of priority of messages: (the most important being first",
+            "options": {
+                "a": "Communications relating to direction finding \u2013 Pan Messages \u2013 Mayday Messages",
+                "b": "Mayday messages \u2013 Meteorological messages \u2013 Pan Messages",
+                "c": "Mayday Messages - Pan Pan Messages \u2013 Communications relating to direction finding"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 132,
+            "question": "132. What does a white dumbell with vertical black stripes mean when displayed in the",
+            "options": {
+                "a": "No aircraft may taxi on the grass",
+                "b": "Aircraft must take off and land on runways only",
+                "c": "Glider operations are in progress at this airfield"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 133,
+            "question": "133. What does a double cross symbol mean when displayed in the signals area of an",
+            "options": {
+                "a": "Glider operations are taking place at the aerodrome",
+                "b": "Aerobatics in progress",
+                "c": "Landings are prohibited"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 134,
+            "question": "134. A marshaller is showing you an open hand, which he is closing into a fist. What",
+            "options": {
+                "a": "Close the doors of the aircraft",
+                "b": "Set brakes",
+                "c": "You may start taxiing"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 135,
+            "question": "135. What does a series of white flashes to an aircraft in the air mean?",
+            "options": {
+                "a": "Cleared to land",
+                "b": "Return for landing",
+                "c": "Land at this aerodrome, proceed to the apron"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 136,
+            "question": "136. If an intercepting aircraft rocks its wings while in front and to the left of you, what",
+            "options": {
+                "a": "Follow me away from a prohibited area",
+                "b": "Follow me away from a restricted area",
+                "c": "You may proceed with own navigation"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 137,
+            "question": "137. Irregular flashing of navigation lights by an intercepted aircraft means:",
+            "options": {
+                "a": "Cannot comply",
+                "b": "Understood, will comply",
+                "c": "In distress"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 138,
+            "question": "138. How long is it suggested to wait before making a second call to an ATSU if they",
+            "options": {
+                "a": "15 minutes",
+                "b": "5 seconds",
+                "c": "10 seconds"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 139,
+            "question": "139. What does 'ATIS' stand for?",
+            "options": {
+                "a": "Automatic Terminal Information Service",
+                "b": "Automatic Traffic Information Service",
+                "c": "Automated Terminal Information Service"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 140,
+            "question": "140. What is an ATIS?",
+            "options": {
+                "a": "An air traffic control unit that operates at busier aerodromes",
+                "b": "A continuous broadcast of recorded non-control aeronautical information",
+                "c": "d. A specialised radio navigation aid"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 141,
+            "question": "141. The ATIS is usually updated:",
+            "options": {
+                "a": "Whenever something changes",
+                "b": "Once every hour",
+                "c": "Once every half hour"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 142,
+            "question": "142. When establishing contact, the station being called is referred to first and then",
+            "options": {
+                "a": "True",
+                "b": "False",
+                "c": "True, but the call should be a reply or read back only."
+            },
+            "answer": "A"
+        },
+        {
+            "id": 143,
+            "question": "143. Under what condition may a pilot abbreviate his callsign when speaking to an air",
+            "options": {
+                "a": "If the controller has first abbreviated the callsign and there is no ambiguity with",
+                "b": "If there is no other aircraft on the frequency that could use the same abbreviation",
+                "c": "On any radio call"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 144,
+            "question": "144. Reply to the following transmission \u201cVT-ABC, Pune Tower\u201d.",
+            "options": {
+                "a": "\u201cVT-ABC standing by\u201d",
+                "b": "\u201cPune Tower, VT-ABC\u201d",
+                "c": "\u201cPune Tower, VT-ABC, do you read?\u201d"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 145,
+            "question": "145. Reply to the following ATC instruction: \u201cVT-ABC, no reported traffic, climb to FL045\u201d",
+            "options": {
+                "a": "No reported traffic to affect the climb to FL045, VT-ABC",
+                "b": "VT-ABC, no reported traffic to affect the climb to FL045",
+                "c": "Climb to FL045, VT-ABC"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 146,
+            "question": "146. What is the correct sequence of a position report?",
+            "options": {
+                "a": "Identification, Position, Time, Route, Flight level or Altitude, Next position and time over it.",
+                "b": "Identification, Route, Position, Time, Flight level or Altitude, Next position and time",
+                "c": "Identification, Flight level or Altitude, Position, Time, Next position and time over it."
+            },
+            "answer": "A"
+        },
+        {
+            "id": 147,
+            "question": "147. Which language/s may be used in radiotelephony in India?",
+            "options": {
+                "a": "English and Hindi",
+                "b": "English only",
+                "c": "Hindi only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 148,
+            "question": "148. What is the meaning of the phrase 'Acknowledge'?",
+            "options": {
+                "a": "No",
+                "b": "Let me know that you have received and understood this message.",
+                "c": "Have I received your message correctly?"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 149,
+            "question": "149. What is the meaning of the phrase 'Affirm'?",
+            "options": {
+                "a": "Yes",
+                "b": "No",
+                "c": "Proceed with your message"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 150,
+            "question": "150. How do you pronounce CAVOK?",
+            "options": {
+                "a": "See-Ae-Vee-Oh-Kay",
+                "b": "Cav-oh-kay",
+                "c": "Cav Auk"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 151,
+            "question": "151. The term \u2018CONFIRM\u2019 used in radiotelephony is best described as meaning that:",
+            "options": {
+                "a": "require the transmitting party to repeat part of their last transmission",
+                "b": "I am in agreement with the transmitting party",
+                "c": "I wish to verify the last transmission or instruction from the transmitting party"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 152,
+            "question": "152. The term \u201cCORRECTION\u201d used in radiotelephony is best described as meaning",
+            "options": {
+                "a": "I am correcting an error in my previous transmission",
+                "b": "I am correcting an error in my own transmission",
+                "c": "I am correcting an error in the transmitting party's last transmission"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 153,
+            "question": "153. What is the standard phraseology used when you fix an error in a transmission?",
+            "options": {
+                "a": "Disregard",
+                "b": "Error",
+                "c": "Correction"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 154,
+            "question": "154. The phrase Negative means:",
+            "options": {
+                "a": "I cannot comply",
+                "b": "I repeat",
+                "c": "No"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 155,
+            "question": "155. Are the words 'Over' and 'Out' used in VHF communications?",
+            "options": {
+                "a": "No, since the release of the transmitting button signals the end of a message.",
+                "b": "No, since they are not aviation terms.",
+                "c": "Yes. This is the standard way of transmitting."
+            },
+            "answer": "A"
+        },
+        {
+            "id": 156,
+            "question": "156. As a radio operator, what phrase would you use to get the person with whom you",
+            "options": {
+                "a": "Please repeat what you just said",
+                "b": "Please repeat",
+                "c": "Say again"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 157,
+            "question": "157. Wilco means:",
+            "options": {
+                "a": "I understand your message and will comply with it",
+                "b": "A place in the USA",
+                "c": "I have fully understood your message"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 158,
+            "question": "158. Having committed to land at a specific aerodrome; the crew calculate that any",
+            "options": {
+                "a": "PAN, PAN, PAN, FUEL",
+                "b": "MAYDAY, MAYDAY, MAYDAY, FUEL",
+                "c": "MINIMUM FUEL"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 159,
+            "question": "159. When should a pilot use the phrase 'take-off'?",
+            "options": {
+                "a": "Requesting permission for take-off",
+                "b": "When lifting off to notify ATC that the aircraft is now airborne",
+                "c": "Acknowledging a clearance for take off"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 160,
+            "question": "160. Which statement is correct regarding clearances issued by controllers?",
+            "options": {
+                "a": "Clearances are always valid to destination",
+                "b": "Clearances do not relieve pilots from compliance with the rules",
+                "c": "Clearances are always issued on a 'first come' basis"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 161,
+            "question": "161. What does 'expedite' mean?",
+            "options": {
+                "a": "Return for landing",
+                "b": "Turn through 360\u00b0",
+                "c": "Hurry up"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 162,
+            "question": "162. What does 'Line up and wait' mean?",
+            "options": {
+                "a": "Take off and wait for further instructions before turning",
+                "b": "Taxi onto the runway and wait for further instructions",
+                "c": "Start the take-off roll but do not lift off"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 163,
+            "question": "163. What should you do if you are told to change frequency and monitor 120.4?",
+            "options": {
+                "a": "Tune into 120.4 and make a radio call to the controller.",
+                "b": "Tune into 120.4 and wait for 1 min",
+                "c": "Tune into 120.4 and listen out."
+            },
+            "answer": "C"
+        },
+        {
+            "id": 164,
+            "question": "164. According to the AIP, when must a pilot report position:",
+            "options": {
+                "a": "When flying in uncontrolled airspace",
+                "b": "When flying in controlled, advisory airspace or on a flight for which alerting action is",
+                "c": "When crossing significant points, or when requested by ATC"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 165,
+            "question": "165. What is the direction of a standard circuit?",
+            "options": {
+                "a": "Right",
+                "b": "Left",
+                "c": "It depends on the surrounding terrain"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 166,
+            "question": "166. What is the direction of a non-standard circuit?",
+            "options": {
+                "a": "Right",
+                "b": "Left",
+                "c": "It depends on the airfield surroundings"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 167,
+            "question": "167. A radio check should not last longer than:",
+            "options": {
+                "a": "10 seconds",
+                "b": "60 seconds",
+                "c": "5 seconds"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 168,
+            "question": "168. You are making a long straight-in approach to land, at what range would you",
+            "options": {
+                "a": "3 nm",
+                "b": "8 nm",
+                "c": "Between 8 nm and 4 nm"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 169,
+            "question": "169. ATC instructs you to join on a non standard right hand base for the runway, the correct",
+            "options": {
+                "a": "Descend to the published circuit height, join on the downwind leg of a right hand pattern and call next",
+                "b": "Fly directly to the base leg position and descend to the circuit height when established on the base leg",
+                "c": "Descend to the published circuit height, join on the base leg by the most direct route"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 170,
+            "question": "170. What does it mean when a runway is reported to be \u201cdamp\u201d?",
+            "options": {
+                "a": "The surface is soaked, but there are no significant patches of standing water visible",
+                "b": "There is sufficient water to produce a surface film",
+                "c": "The runway surface shows a change of colour due to moisture"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 171,
+            "question": "171. What does the transponder base its altitude information on?",
+            "options": {
+                "a": "Height above ground level",
+                "b": "Altitude above sea level",
+                "c": "What is indicated on the altimeter"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 172,
+            "question": "172. When changing the squawk code, you should:",
+            "options": {
+                "a": "Always turn the dials clockwise",
+                "b": "Set the transponder to 'standby' first",
+                "c": "Press 'ident' before changing anything"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 173,
+            "question": "173. Which of the following correctly lists special purpose codes that are to be used in",
+            "options": {
+                "a": "Distress 7700; Hijacking 7500; Communication failure 7600",
+                "b": "Distress 7700; Hijacking 7600; Communication failure 7500",
+                "c": "Distress 7500; Hijacking 7700; Communication failure 7600"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 174,
+            "question": "174. You experience a radio failure but have a serviceable transponder, what code will",
+            "options": {
+                "a": "7500",
+                "b": "7600",
+                "c": "7700"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 175,
+            "question": "175. Why would a controller request an aircraft to confirm its flight level if that aircraft",
+            "options": {
+                "a": "To confirm that the pilot has set the correct pressure setting for the transponder.",
+                "b": "To see if the pilot flying the aircraft knows which flight level he or she should be flying",
+                "c": "To verify that the altitude being broadcast by the transponder is correct."
+            },
+            "answer": "C"
+        },
+        {
+            "id": 176,
+            "question": "176. Does an ATC clearance always include prevention of collision with terrain?",
+            "options": {
+                "a": "Yes",
+                "b": "Only in mountainous areas",
+                "c": "Only when the aircraft is under radar control"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 177,
+            "question": "177. On IFR flights, who is responsible for the prevention of collision with terrain?",
+            "options": {
+                "a": "The Pilot",
+                "b": "ATC, when IFR flights are vectored by radar",
+                "c": "Both A and B are correct"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 178,
+            "question": "178. If you don\u2019t receive a reply immediately to your call:",
+            "options": {
+                "a": "Call again immediately and shout louder",
+                "b": "Turn the volume up",
+                "c": "Wait 10 seconds and call again"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 179,
+            "question": "179. In an attempt to correct a suspected radio failure, a pilot should check:",
+            "options": {
+                "a": "The appropriate frequency charts, POH and that the ignition switch is ON",
+                "b": "The volume control, selected frequency and aircraft electrical system",
+                "c": "For interference from cellular phones and GPS"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 180,
+            "question": "180. When not receiving an answer to a number of attempts to make contact, which of",
+            "options": {
+                "a": "Check the correct frequency has been set",
+                "b": "Tap the microphone very hard against a hard object",
+                "c": "Check that the master switch is on"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 181,
+            "question": "181. A pilot on a VFR cross country flight to a controlled aerodrome experiences radio",
+            "options": {
+                "a": "Continue as per flight plan",
+                "b": "Land at the nearest aerodrome maintaining VMC and advise ATC as soon as possible after landing",
+                "c": "Return to the departure aerodrome"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 182,
+            "question": "182. What are the two emergency categories?",
+            "options": {
+                "a": "Distress and urgency",
+                "b": "Danger and important",
+                "c": "MAYDAY and PAN PAN"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 183,
+            "question": "183. Which of the following are emergency communications?",
+            "options": {
+                "a": "Meteorological and safety messages",
+                "b": "Distress and urgency messages",
+                "c": "Flight safety and direction finding messages"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 184,
+            "question": "184. Radio silence can be imposed by an aeronautical station in case of:",
+            "options": {
+                "a": "Technical difficulties",
+                "b": "Urgency communication",
+                "c": "Distress traffic"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 185,
+            "question": "185. Which of the following indicate a Distress message is being broadcast?",
+            "options": {
+                "a": "Mayday, Mayday, Mayday",
+                "b": "Pan, Pan, Pan",
+                "c": "SOS, SOS, SOS"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 186,
+            "question": "186. How do you cancel a MAYDAY after you have transmitted it?",
+            "options": {
+                "a": "Call the nearest police station after landing safely",
+                "b": "Phone the nearest ATSU and advise them to cancel the MAYDAY",
+                "c": "Transmit a \u201cCancel MAYDAY'' with the reason"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 187,
+            "question": "187. On a flight from Mumbai to Delhi under Radar Control, near Ahmedabad, you develop an",
+            "options": {
+                "a": "Declare a MAYDAY, select a suitable field and carry out an emergency landing",
+                "b": "Declare a PAN PAN, route towards Ahmedabad and land even if the airfield is unmanned",
+                "c": "Declare a PAN PAN, route towards Ahmedabad and land only when you have"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 188,
+            "question": "188. How should a call for assistance be initiated when an aircraft is in a situation",
+            "options": {
+                "a": "Climb, confess, conserve",
+                "b": "Mayday, Mayday, Mayday",
+                "c": "Pan-Pan x 3"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 189,
+            "question": "189. An urgency call should be initiated by the words:",
+            "options": {
+                "a": "Pan-Pan, Pan-Pan, Pan-Pan",
+                "b": "Mayday-Mayday-Mayday",
+                "c": "Pan-Pan-Pan"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 190,
+            "question": "190. With regards to the declaration of SAR, the term `INCERFA` is best described as:",
+            "options": {
+                "a": "Uncertainty phase",
+                "b": "When the aircraft is in distress",
+                "c": "The aircraft is low on fuel"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 191,
+            "question": "191. The Three Search and Rescue phases are:",
+            "options": {
+                "a": "Inserted, Alerted, Distressed",
+                "b": "Incerfa, Alerfa, Detresfa",
+                "c": "Information, Ambulance, Discovery"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 192,
+            "question": "192. When you call a \u201cMAYDAY\", the ATC will go to which of the search and rescue",
+            "options": {
+                "a": "ALERFA",
+                "b": "INCERFA",
+                "c": "DETRESFA"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 193,
+            "question": "193. What is the order of priority of tasks that a pilot should always keep in mind?",
+            "options": {
+                "a": "1. Aviate 2. Navigate 3. Communicate",
+                "b": "1. Communicate 2. Navigate 3. Aviate",
+                "c": "1. Navigate 2. Aviate 3. Communicate"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 194,
+            "question": "194. What does the emergency ground symbol 'V' mean?",
+            "options": {
+                "a": "Need assistance",
+                "b": "This way",
+                "c": "Need medical assistance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 195,
+            "question": "195. What does the Ground/Air emergency signalling code \u2018X\u2019 mean?",
+            "options": {
+                "a": "This is where we are",
+                "b": "Require medical Assistance",
+                "c": "Nobody is injured"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 196,
+            "question": "196. The process of conveying information by a radio wave is called:",
+            "options": {
+                "a": "Morse code",
+                "b": "Heterodyning",
+                "c": "Modulation"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 197,
+            "question": "197. With frequency modulated transmissions the:",
+            "options": {
+                "a": "Amplitude is constant and the frequency varies.",
+                "b": "Frequency is constant and the amplitude varies.",
+                "c": "Amplitude and frequency vary."
+            },
+            "answer": "A"
+        },
+        {
+            "id": 198,
+            "question": "198. The wavelength of a radio wave transmission is:",
+            "options": {
+                "a": "The number of cycles in one second",
+                "b": "The distance travelled during the transmission of one cycle",
+                "c": "The complete change of direction current"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 199,
+            "question": "199. If the wavelength is 3 cm, the frequency is:",
+            "options": {
+                "a": "74 MHz",
+                "b": "100 GHz",
+                "c": "10 000 MHz"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 200,
+            "question": "200. If a signal of two hertz was transmitted for one second, the physical space",
+            "options": {
+                "a": "300 000 000 Metres.",
+                "b": "150 000 000 Metres.",
+                "c": "600 000 000 Metres."
+            },
+            "answer": "B"
+        },
+        {
+            "id": 201,
+            "question": "201. A Frequency modulated radio wave modulates in:",
+            "options": {
+                "a": "Amplitude",
+                "b": "Frequency",
+                "c": "Both A and B above are correct"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 202,
+            "question": "202. A horizontally polarized radio wave has its:",
+            "options": {
+                "a": "Electrical field in the horizontal plane",
+                "b": "Electrical field in the vertical plane",
+                "c": "Magnetic field in the horizontal plane"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 203,
+            "question": "203. If a radio wave is horizontally polarized the:",
+            "options": {
+                "a": "Electrical component is in the vertical plane and the magnetic component is horizontal",
+                "b": "Electrical component is in the horizontal plane and the magnetic component is vertical.",
+                "c": "Magnetic component is horizontal with the electrical component 180\u00b0 out of phase"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 204,
+            "question": "204. The frequency range from 30-300MHz is known as:",
+            "options": {
+                "a": "VLF",
+                "b": "UHF",
+                "c": "VHF"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 205,
+            "question": "205. A typical wavelength of a VLF transmission is:",
+            "options": {
+                "a": "50 cm",
+                "b": "30 km",
+                "c": "100 m"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 206,
+            "question": "206. Static interference increases with an:",
+            "options": {
+                "a": "Increase in frequency",
+                "b": "Decrease in frequency",
+                "c": "Decrease in wavelength"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 207,
+            "question": "207. Attenuation is the loss of radio energy due to:",
+            "options": {
+                "a": "Diffraction.",
+                "b": "Interference.",
+                "c": "Contact with the surface of the earth"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 208,
+            "question": "208. The bending of a radio wave by the Earth\u2019s surface is greatest on:",
+            "options": {
+                "a": "VLF",
+                "b": "LF",
+                "c": "MF"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 209,
+            "question": "209. Fading of low frequency and medium frequency at night may be due to:",
+            "options": {
+                "a": "Poor receiver sensitivity and ionospheric attenuation",
+                "b": "Simultaneous reception of sky and surface waves",
+                "c": "Reception of space waves and atmospheric attenuation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 210,
+            "question": "210. The erratic change in received radio signals known as fading can be caused by:",
+            "options": {
+                "a": "Increasing distance from the transmitter",
+                "b": "Rays from the sun heating the ionosphere during the day",
+                "c": "Mixed skywave and ground wave reception"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 211,
+            "question": "211. Static is caused by?",
+            "options": {
+                "a": "Other radio transmissions.",
+                "b": "Buildings",
+                "c": "Electromagnetic disturbances"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 212,
+            "question": "212. Low frequency waves have a greater range capability due to:",
+            "options": {
+                "a": "Bending due to refraction",
+                "b": "Line of sight",
+                "c": "Ionised refraction in the ionosphere"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 213,
+            "question": "213. VHF voice communication frequencies are:",
+            "options": {
+                "a": "108 to 112 MHz.",
+                "b": "108 to 117.9 MHz.",
+                "c": "118 to 136 MHz."
+            },
+            "answer": "C"
+        },
+        {
+            "id": 214,
+            "question": "214. The distance a VHF radio signal may be received or transmitted is determined by:",
+            "options": {
+                "a": "The height difference between the two transmitters / receivers",
+                "b": "The power of the transmitter",
+                "c": "Both the above are correct"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 215,
+            "question": "215. What are the propagation characteristics of VHF?",
+            "options": {
+                "a": "The waves travel along the surface of the earth and penetrate into valleys in a way",
+                "b": "Practically straight line similar to light waves",
+                "c": "Similar to short waves with practically no atmospheric disturbance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 216,
+            "question": "216. The distance between a station and the first wave returning to earth is called the:",
+            "options": {
+                "a": "Skip distance",
+                "b": "Wave length",
+                "c": "Frequency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 217,
+            "question": "217. Skip distance is the distance between:",
+            "options": {
+                "a": "Successive skywave touchdown points",
+                "b": "The distance between the end of the ground wave and the first skywave return",
+                "c": "The distance between a transmitter and the first skywave return"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 218,
+            "question": "218. Selecting a lower HF/RT frequency at night results in:",
+            "options": {
+                "a": "An increase of the critical angle.",
+                "b": "An increase of the dead space.",
+                "c": "A decrease of the skip distance."
+            },
+            "answer": "C"
+        },
+        {
+            "id": 219,
+            "question": "219. Reception of HF communication by night is affected by:",
+            "options": {
+                "a": "The lower ionosphere density",
+                "b": "The height of the reflective layer is reduced",
+                "c": "HF communications are not affected"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 220,
+            "question": "220. The \u201csquelch\u201d control on a VHF communication receiver:",
+            "options": {
+                "a": "Extends the range of the receiver.",
+                "b": "Prevents feedback.",
+                "c": "Disables receiver output when no signals are being received so preventing noise"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 221,
+            "question": "221. Why should you not smoke or have open fires around batteries?",
+            "options": {
+                "a": "This might distract you when you should be monitoring the battery",
+                "b": "Batteries give off highly flammable fumes",
+                "c": "Smoking and open fires around aircraft fuel is dangerous"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 222,
+            "question": "222. The following applies for aircraft equipped with ACAS:",
+            "options": {
+                "a": "Separation minima may be reduced by ATC between aircraft equipped with ACAS",
+                "b": "As the ACAS capability of an aircraft is known to ATC, pilots may be required to",
+                "c": "The ATS procedures to be applied to aircraft with ACAS shall be identical to those"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 223,
+            "question": "223.. In which airspace or region would one generally find SELCAL:",
+            "options": {
+                "a": "Airways",
+                "b": "RNAV routes",
+                "c": "Oceanic FIR"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 224,
+            "question": "224. The frequency band of VOR equipment is from:",
+            "options": {
+                "a": "108 to 117.95 MHz",
+                "b": "112 to 117.95 MHz",
+                "c": "109 to 121 MHz"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 225,
+            "question": "225. The frequency band of VOR equipment exhibits a characteristic of:",
+            "options": {
+                "a": "108 to 117.95 MHz with odd tenths after the decimal from 108-112 MHz",
+                "b": "112 to 117.95 MHz",
+                "c": "108 to 117.95 MHz with even tenths after the decimal from 108-112 MHz"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 226,
+            "question": "226. The components of an ILS include:",
+            "options": {
+                "a": "Localiser, glide slope, marker beacons",
+                "b": "Localiser, DME, glide slope",
+                "c": "Localiser and glide slope only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 227,
+            "question": "227. The correct abbreviation for Delay is:",
+            "options": {
+                "a": "DLY",
+                "b": "DLA",
+                "c": "DEL"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 228,
+            "question": "228. The full form of XCVR is:",
+            "options": {
+                "a": "Transponder",
+                "b": "Cross-receiver",
+                "c": "Transceiver"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 230,
+            "question": "230. A runway that has a shiny surface due to moisture but does not have patches of standing",
+            "options": {
+                "a": "Damp",
+                "b": "Wet",
+                "c": "Contaminated"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 231,
+            "question": "231. The RVR for a runway is generally broadcast for which points?",
+            "options": {
+                "a": "Touch down zone, midpoint, stop end",
+                "b": "Threshold, midpoint, stopway",
+                "c": "Threshold, touch down zone, stop end"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 232,
+            "question": "232. A one-way transmission to \u201cALL STATIONS\u201d is called:",
+            "options": {
+                "a": "Blind",
+                "b": "Broadcast",
+                "c": "All-Call"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 233,
+            "question": "233. SELCAL stands for:",
+            "options": {
+                "a": "Selective calibration",
+                "b": "Selective callback",
+                "c": "Selective calling"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 234,
+            "question": "234. The number of Search and Rescue coordination centres in India are:",
+            "options": {
+                "a": "3",
+                "b": "4",
+                "c": "5"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 235,
+            "question": "235. The bearing and position accuracy of a Class A VOR should be:",
+            "options": {
+                "a": "+/- 2\u00b0 by day, 2 NM",
+                "b": "+/- 2\u00b0 by day and night, 5 NM",
+                "c": "+/- 2\u00b0 by day and night, 2 NM"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 236,
+            "question": "236. An Expected Approach Time (EAT) shall be transmitted to the pilot when a delay of what",
+            "options": {
+                "a": "10 mins or more",
+                "b": "15 mins or more",
+                "c": "30 mins or more"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 237,
+            "question": "237. In a duplex communications system:",
+            "options": {
+                "a": "Telecommunications takes place between both stations simultaneously",
+                "b": "Telecommunications takes place between both stations one at a time",
+                "c": "Telecommunications takes place between both stations midway"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 238,
+            "question": "238. In a weather report, SCT means:",
+            "options": {
+                "a": "Cloud cover between 5-6 oktas",
+                "b": "Cloud cover between 1-2 oktas",
+                "c": "Cloud cover between 3-4 oktas"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 239,
+            "question": "239. The minimum visibility and cloud clearance for a VFR flight in Class G airspace flying at 4500\u2019",
+            "options": {
+                "a": "3 NM visibility, clear of clouds, surface in sight",
+                "b": "3 km visibility, clear of clouds, surface in sight",
+                "c": "5 km visibility, 1500m horizontal distance from cloud, 1000ft vertical distance from cloud"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 240,
+            "question": "240. GAGAN stands for:",
+            "options": {
+                "a": "GPS-Aided Geomagnetic Authority Navigation",
+                "b": "GPS-Aided Geo-Augmented Navigation",
+                "c": "GPS-Aided Ground-Augmented Navigation"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 241,
+            "question": "241. Which of the following is not an existing GNSS system:",
+            "options": {
+                "a": "BeiDou",
+                "b": "Galileo",
+                "c": "GPRS"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 242,
+            "question": "242. GAGAN is an example of:",
+            "options": {
+                "a": "ABAS",
+                "b": "SBAS",
+                "c": "GBAS"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 243,
+            "question": "243. The intermediate frequency in most AM radio receivers is:",
+            "options": {
+                "a": "455 KHz",
+                "b": "10.7 MHz",
+                "c": "500 MHz"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 244,
+            "question": "244. The intermediate frequency in most FM radio receivers is:",
+            "options": {
+                "a": "455 KHz",
+                "b": "10.7 MHz",
+                "c": "500 MHz"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 245,
+            "question": "245. RADARA stands for:",
+            "options": {
+                "a": "Regional and Domestic Air Route Areas",
+                "b": "Regional and Differential Air Route Areas",
+                "c": "Radio and Domestic Air Route Areas"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 246,
+            "question": "246. MWARA stands for:",
+            "options": {
+                "a": "Major World Air Route Areas",
+                "b": "Medium Wave Air Route Areas",
+                "c": "Middle Western Air Route Areas"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 247,
+            "question": "247. How many RADARA networks exist in India?",
+            "options": {
+                "a": "3",
+                "b": "4",
+                "c": "5"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 248,
+            "question": "248. How many MWARA networks exist in India?",
+            "options": {
+                "a": "3",
+                "b": "4",
+                "c": "5"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 249,
+            "question": "249. Which of the following MWARA networks do not exist in India?",
+            "options": {
+                "a": "SEA-1",
+                "b": "MID-2",
+                "c": "CEP-3"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 250,
+            "question": "250. NOTAM B in India consists of information:",
+            "options": {
+                "a": "lasting more than 2 hours",
+                "b": "lasting more than 30 mins but less than 2 hours",
+                "c": "concerning domestic flights only"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 251,
+            "question": "251. NOTAM D in India consists of information:",
+            "options": {
+                "a": "lasting more than 2 hours",
+                "b": "lasting more than 30 mins but less than 2 hours",
+                "c": "concerning domestic aerodromes controlled by the military"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 252,
+            "question": "252. NOTAMs in India are issued by:",
+            "options": {
+                "a": "DGCA",
+                "b": "NOF",
+                "c": "AAI"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 253,
+            "question": "253. The full form of RNP is:",
+            "options": {
+                "a": "Receiver Navigation Performance",
+                "b": "Required Navigation Performance",
+                "c": "Regional Navigation Performance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 254,
+            "question": "254. To obtain a 3D fix with GPS, the aircraft needs to receive a signal from how many satellites?",
+            "options": {
+                "a": "3",
+                "b": "4",
+                "c": "5"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 255,
+            "question": "255. The full form of RAIM is:",
+            "options": {
+                "a": "Required Autonomous Integrated Monitoring",
+                "b": "Receiver Autonomous Integrated Monitoring",
+                "c": "Regional Autonomous Integrated Monitoring"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 256,
+            "question": "256. Reception from how many satellites is required for normal RAIM functioning?",
+            "options": {
+                "a": "4",
+                "b": "5",
+                "c": "6"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 257,
+            "question": "257. Reception from how many satellites is required for RAIM during IFR flight?",
+            "options": {
+                "a": "4",
+                "b": "5",
+                "c": "6"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 258,
+            "question": "258. According to the ICAO, how accurate do GPS signals have to be for standard positioning",
+            "options": {
+                "a": "90%",
+                "b": "95%",
+                "c": "98%"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 259,
+            "question": "259. How many ELTs are required for aircraft with more than 14 passengers?",
+            "options": {
+                "a": "At least 2, one of which should be automatic",
+                "b": "At least 1, which should be automatic",
+                "c": "At least 2, which can be automatic or manual"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 260,
+            "question": "260. What kind of power source do ELTs use?",
+            "options": {
+                "a": "Dry cells",
+                "b": "Secondary cells",
+                "c": "Ni-Cd cells"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 261,
+            "question": "261. Which of these is not a valid SELCAL code?",
+            "options": {
+                "a": "FJ-PT",
+                "b": "CN-BK",
+                "c": "EK-GQ"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 262,
+            "question": "262. A document satisfying international requirements for containing information of a lasting",
+            "options": {
+                "a": "AIC",
+                "b": "NOTAM",
+                "c": "AIP"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 263,
+            "question": "263. The section of the AIP that contains information about runway elevation, transition altitudes,",
+            "options": {
+                "a": "GEN",
+                "b": "MAP",
+                "c": "AD"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 264,
+            "question": "264. The following information is not contained in the aerodrome charts of the AIP:",
+            "options": {
+                "a": "MDA/H",
+                "b": "OCA/H",
+                "c": "Transition altitude"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 265,
+            "question": "265. The full form of AIRAC is:",
+            "options": {
+                "a": "Aeronautical Information Received and Contacted",
+                "b": "Aeronautical Information Revisions and Corrections",
+                "c": "Aeronautical Information Regulation and Control"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 266,
+            "question": "266. A double AIRAC cycle consists of:",
+            "options": {
+                "a": "56 days",
+                "b": "28 days",
+                "c": "14 days"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 267,
+            "question": "267. Heterodyning two frequencies gives you the following mixtures:",
+            "options": {
+                "a": "Two original frequencies, single sideband, and a number of undesirable mixtures",
+                "b": "The sum of the two original frequencies, and a number of undesirable mixtures",
+                "c": "Two original frequencies, upper sideband, lower sideband, and a number of undesirable mixtures"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 268,
+            "question": "268. In India, the SAR LUTs are established at:",
+            "options": {
+                "a": "Mumbai and Delhi",
+                "b": "Bengaluru and Lucknow",
+                "c": "Chennai and Port Blair"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 269,
+            "question": "269. The full form of SAR LUT is:",
+            "options": {
+                "a": "Search and Rescue Local User Transport",
+                "b": "Search and Rescue Local User Terminal",
+                "c": "Search and Rescue Local Unified Terminal"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 270,
+            "question": "270. EAT is calculated by:",
+            "options": {
+                "a": "The pilot-in-command",
+                "b": "The approach controller",
+                "c": "The co-pilot"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 271,
+            "question": "271. The meaning of \u2018Wilco\u2019 is:",
+            "options": {
+                "a": "I understand your message",
+                "b": "I will coordinate your message",
+                "c": "I understand and will comply with your message"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 272,
+            "question": "272. The abbreviation WXR means:",
+            "options": {
+                "a": "Weather",
+                "b": "Weather radar",
+                "c": "Weather received"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 273,
+            "question": "273. An AIREP message contains:",
+            "options": {
+                "a": "Position report, meteorological report and operational information",
+                "b": "Meteorological report, flight condition report and safety report",
+                "c": "Position report, turbulence report and observed weather trend report"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 274,
+            "question": "274. Operational information in an AIREP message consists of:",
+            "options": {
+                "a": "Position report and meteorological report",
+                "b": "Flight condition report and safety report",
+                "c": "ETA and endurance"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 275,
+            "question": "275. The time at which ATC expects an arriving aircraft, following a delay, will leave its holding fix",
+            "options": {
+                "a": "ETA",
+                "b": "EAT",
+                "c": "AET"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 276,
+            "question": "276. An aerodrome traffic circuit consists of the following portions:",
+            "options": {
+                "a": "Upwind, crosswind, downwind, reverse crosswind, final",
+                "b": "Upwind, crosswind, downwind, base, final",
+                "c": "Upwind, crosswind, downwind, procedure turn, final"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 277,
+            "question": "277. The call sign used for the station that gives an aircraft a route clearance before startup is",
+            "options": {
+                "a": "Delivery",
+                "b": "Clearance",
+                "c": "Radio"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 278,
+            "question": "278. If an en-route clearance is obtained before departure via the ACARS system, it is known as:",
+            "options": {
+                "a": "Pre-departure clearance",
+                "b": "Pre-clearance",
+                "c": "Pre-radio clearance"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 279,
+            "question": "279. The full form of ACARS is:",
+            "options": {
+                "a": "Airborne Collision Avoidance and Regulation System",
+                "b": "Aircraft Communications Addressing and Reporting System",
+                "c": "Airborne Communication Alerting and Reporting System"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 280,
+            "question": "280. The classifications of AIRPROX are:",
+            "options": {
+                "a": "Risk of collision, safety not assured, no risk of collision, safety not determined",
+                "b": "Risk of collision, safety not assured, no risk of collision, safety assured",
+                "c": "High risk of collision, medium risk of collision, low risk of collision, no risk of collision"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 281,
+            "question": "281. ETOPS stands for:",
+            "options": {
+                "a": "Engines Turn Or Passengers Swim",
+                "b": "Extended Twin-engine Operations Predetermined Standards",
+                "c": "Extended-range Twin-engine Operating Performance Standards"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 282,
+            "question": "282. EDTO stands for:",
+            "options": {
+                "a": "Extended Duty Time Operations",
+                "b": "Extended Duration Time Operations",
+                "c": "Extended Diversion Time Operations"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 283,
+            "question": "283. A situation where the distance between two aircraft and their relative positions and speed are",
+            "options": {
+                "a": "AIRPROX",
+                "b": "TCAS",
+                "c": "MIDPROX"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 284,
+            "question": "284. A location on the movement area of an aerodrome with a history or potential risk of collision",
+            "options": {
+                "a": "High-risk area",
+                "b": "Cautionary area",
+                "c": "Hot spot"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 285,
+            "question": "285. The Morse code \u2026 - - -  \u2026 is a signal for:",
+            "options": {
+                "a": "Distress",
+                "b": "Urgency",
+                "c": "Navigation aid out of service"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 286,
+            "question": "286. The Morse code -..- -..- -..-  is a signal for:",
+            "options": {
+                "a": "Distress",
+                "b": "Urgency",
+                "c": "Navigation aid out of service"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 287,
+            "question": "287. The first part of the runway that is usable for landing is called:",
+            "options": {
+                "a": "Touch down zone",
+                "b": "Landing area",
+                "c": "Threshold"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 288,
+            "question": "288. The full form of PANS is:",
+            "options": {
+                "a": "Urgency signal",
+                "b": "Procedures for Air Navigation Service",
+                "c": "Pre-airborne Navigation System"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 289,
+            "question": "289. Communication between Tower and Aircraft is of what type:",
+            "options": {
+                "a": "Simplex",
+                "b": "Duplex",
+                "c": "Triplex"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 290,
+            "question": "290. The full form of SARPS is:",
+            "options": {
+                "a": "Systems and Receiver Propagation Services",
+                "b": "Special Aviation Report for Passenger Services",
+                "c": "Standards and Recommended Practices"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 291,
+            "question": "291. The inter-pilot frequency is:",
+            "options": {
+                "a": "121.5 MHz",
+                "b": "100.00 MHz",
+                "c": "123.45 MHz"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 292,
+            "question": "292. If the runway surface has darkened due to moisture but with no reflective appearance, it is",
+            "options": {
+                "a": "Damp",
+                "b": "Wet",
+                "c": "Contaminated"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 293,
+            "question": "293. MSA is established for instrument approaches around a primary navigation aid for a distance",
+            "options": {
+                "a": "25 NM",
+                "b": "50 NM",
+                "c": "15 NM"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 294,
+            "question": "294. What is the meaning of the abbreviation ETO?",
+            "options": {
+                "a": "Estimated time overall",
+                "b": "Estimated time over next significant point",
+                "c": "Estimated time onward"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 295,
+            "question": "295. Zero oktas in a METAR is given as:",
+            "options": {
+                "a": "00000",
+                "b": "SKC",
+                "c": "NOSIG"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 296,
+            "question": "296. Which of these aircraft categories must be included in the radio call sign?",
+            "options": {
+                "a": "Light",
+                "b": "Medium",
+                "c": "Heavy"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 297,
+            "question": "297. Unlawful interference will raise the alerting service level to:",
+            "options": {
+                "a": "INCERFA",
+                "b": "ALERFA",
+                "c": "DETRESFA"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 298,
+            "question": "298. Frequency range 2 to 4 GHz is known as:",
+            "options": {
+                "a": "C band",
+                "b": "S band",
+                "c": "L band"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 299,
+            "question": "299. The correct abbreviation for \u2018aviation routine weather report\u2019 is:",
+            "options": {
+                "a": "ARWR",
+                "b": "METAR",
+                "c": "WXR"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 300,
+            "question": "300. TORA stands for:",
+            "options": {
+                "a": "Take off roll available",
+                "b": "Take off risk acceptable",
+                "c": "Take off run available"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 301,
+            "question": "301. Which of the following phrases means \u2018Authorised to proceed under the conditions",
+            "options": {
+                "a": "Cleared",
+                "b": "Affirm",
+                "c": "Confirmed"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 302,
+            "question": "302. Which of the following phrases means \u2018Wait and I will call you\u2019:",
+            "options": {
+                "a": "Pause",
+                "b": "Stand by",
+                "c": "Wait"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 303,
+            "question": "303. Which of the following phrases is used to indicate separation between portions of a",
+            "options": {
+                "a": "Break-Break",
+                "b": "Stop",
+                "c": "Break"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 304,
+            "question": "304. Which of the following phrases is used to indicate separation between messages in a busy",
+            "options": {
+                "a": "Stop",
+                "b": "Break-Break",
+                "c": "Break"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 305,
+            "question": "305. The phrase \u2018Cleared for immediate takeoff\u2019 means:",
+            "options": {
+                "a": "Take off without completing the pre-takeoff checklist",
+                "b": "Taxi onto the runway and initiate the takeoff roll with no delay",
+                "c": "Make sure the throttle is fully opened before releasing brakes for takeoff"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 306,
+            "question": "306. What is the unit of potential difference?",
+            "options": {
+                "a": "Watt",
+                "b": "Ohm",
+                "c": "Volt"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 307,
+            "question": "307. What is the definition of one volt?",
+            "options": {
+                "a": "The amount of current required to force 1 volt to flow through 1 ohm of resistance",
+                "b": "The potential difference required to force 1 ampere of current to flow through 1 ohm of",
+                "c": "The amount of voltage required to force 1 volt to flow through 1 ohm of resistance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 308,
+            "question": "308. What happens in an electrical circuit when current flows through a load?",
+            "options": {
+                "a": "A magnetic field surrounds the battery",
+                "b": "Current is dropped across the load",
+                "c": "Voltage is dropped across the load"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 309,
+            "question": "309. The potential difference between two conductors insulated from each other is measured in:",
+            "options": {},
+            "answer": "A"
+        },
+        {
+            "id": 310,
+            "question": "310. What happens when electrons flow in a conductor?",
+            "options": {
+                "a": "The magnitude of the current increases",
+                "b": "A magnetic field is produced",
+                "c": "The voltage increases proportional with its resistance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 311,
+            "question": "311. What is the end of a suspended magnet that points toward the North Pole called?",
+            "options": {},
+            "answer": "A"
+        },
+        {
+            "id": 312,
+            "question": "312. Which of the following is correct for Coulomb\u2019s law (electric charges)?",
+            "options": {
+                "a": "Force of attraction is inversely proportional to the square of the distance between two opposite",
+                "b": "Force of attraction is proportional to the square of the distance between two opposite charges",
+                "c": "Force of attraction is inversely proportional to the distance between two opposite charges"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 313,
+            "question": "313. If the diameter of a wire is increased its resistance will:",
+            "options": {
+                "a": "Increase",
+                "b": "Decrease",
+                "c": "Remain the same"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 314,
+            "question": "314. In a simple electrical circuit, if the power consuming devices are connected in parallel, the",
+            "options": {
+                "a": "The sum of the currents taken divided by the number of devices",
+                "b": "The sum of the currents taken by the devices",
+                "c": "The sum of the reciprocals of the currents taken by the devices"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 315,
+            "question": "315. The total resistance of a number of power consuming devices connected in series is:",
+            "options": {},
+            "answer": "A"
+        },
+        {
+            "id": 316,
+            "question": "316. The true statement among the following in relation to the application of Ohm's law is:",
+            "options": {
+                "a": "The current in a circuit is directly proportional to the resistance of the circuit",
+                "b": "Current in a circuit is inversely proportional to the electromotive force",
+                "c": "Current in a circuit is directly proportional to the applied electromotive force"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 317,
+            "question": "317. Usually, with regard to electrical conductors:",
+            "options": {
+                "a": "The resistance decreases with increasing temperature",
+                "b": "The resistance increases with increasing temperature",
+                "c": "The resistance remains constant regardless of temperature"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 318,
+            "question": "318. The current in a DC circuit, according to Ohm's law, can be described as:",
+            "options": {
+                "a": "Proportional to both the voltage and the resistance",
+                "b": "Inversely proportional to the resistance and proportional to the voltage",
+                "c": "Equal to the voltage regardless of the resistance"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 319,
+            "question": "319. The international symbol of electrical power is:",
+            "options": {
+                "a": "P, and it is measured in watts",
+                "b": "I, and it is measured in amperes",
+                "c": "V, and it is measured in volts"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 320,
+            "question": "320. The commonly used symbol of resistance is:",
+            "options": {
+                "a": "V, and it is measured in volts",
+                "b": "R, and it is measured in ohms",
+                "c": "P, and it is measured in watts"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 321,
+            "question": "321. Which component serves as the prime source of continuous electrical power in an aircraft?",
+            "options": {
+                "a": "The generator/alternator",
+                "b": "The hot bus",
+                "c": "The battery"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 322,
+            "question": "322. Which of the following is the correct frequency to make a distress call to maritime services?",
+            "options": {
+                "a": "121.5 MHz",
+                "b": "2182 kHz",
+                "c": "243 MHz"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 323,
+            "question": "323. On approach, VFR traffic will contact which of the following frequencies when arriving at the",
+            "options": {
+                "a": "Tower/Approach",
+                "b": "Approach/Tower",
+                "c": "Control/Tower"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 324,
+            "question": "324. When first contacting an ATSU, what callsign follows after station identification?",
+            "options": {
+                "a": "ATSU callsign",
+                "b": "Aircraft callsign",
+                "c": "Intent message"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 325,
+            "question": "325. When asking for a repeat of a message, you should say:",
+            "options": {
+                "a": "Words twice",
+                "b": "Say again",
+                "c": "Speak Slower"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 326,
+            "question": "326. The Q code for TRUE BEARING from a station is:",
+            "options": {
+                "a": "QDR",
+                "b": "QFE",
+                "c": "QTE"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 327,
+            "question": "327. The selection of the code 7600 on a transponder indicates:",
+            "options": {
+                "a": "Loss of communication",
+                "b": "Distress",
+                "c": "Urgency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 328,
+            "question": "328. The callsign of a station controlling surface vehicles in the maneuvering area would be:",
+            "options": {
+                "a": "Tower",
+                "b": "Clearance",
+                "c": "Ground"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 329,
+            "question": "329. In order to make a message effective you should:",
+            "options": {
+                "a": "Use words twice.",
+                "b": "Speak slower",
+                "c": "Speak at a constant volume"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 330,
+            "question": "330. If you are unable to contact a station on a designated frequency you should:",
+            "options": {
+                "a": "Try another appropriate frequency.",
+                "b": "Start transmitting blind.",
+                "c": "Land at the nearest suitable aerodrome."
+            },
+            "answer": "A"
+        },
+        {
+            "id": 331,
+            "question": "331. The correct reply to the instruction \u201cHOLD SHORT AT RUNWAY\u201d is:",
+            "options": {
+                "a": "WILCO",
+                "b": "ROGER",
+                "c": "HOLDING SHORT"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 332,
+            "question": "332. The message \u201cREADABILITY 3\u201d means:",
+            "options": {
+                "a": "Readable now and then.",
+                "b": "Readable.",
+                "c": "Readable but with difficulty."
+            },
+            "answer": "C"
+        },
+        {
+            "id": 333,
+            "question": "333. The phrase to use when you want to say \u201cyes\u201d is:",
+            "options": {
+                "a": "AFFIRMATIVE",
+                "b": "ROGER",
+                "c": "AFFIRM"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 334,
+            "question": "334. If the pilot of VT-ABC wishes to obtain a true bearing from a VDF station, the correct RTF",
+            "options": {
+                "a": "VT-ABC, Request QDR, VT-ABC",
+                "b": "QTE, QTE, VT-ABC, Request QTE, VT-ABC.",
+                "c": "VT-ABC Request QDM, VT-ABC."
+            },
+            "answer": "B"
+        },
+        {
+            "id": 335,
+            "question": "335. The phrase \u201cSquawk Charlie\u201d means:",
+            "options": {
+                "a": "Select \u2018ALT\u2019 on the transponder.",
+                "b": "Confirm the transponder is selected ON.",
+                "c": "Select 7700 on the transponder."
+            },
+            "answer": "A"
+        },
+        {
+            "id": 336,
+            "question": "336. An altitude of 10500 feet is transmitted as:",
+            "options": {
+                "a": "TEN TOUSAND FIFE HUNDRED FEET.",
+                "b": "WUN ZERO TOUSAND FIFE HUNDRED FEET",
+                "c": "WUN FIFE ZERO ZERO ZERO FEET"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 337,
+            "question": "337. If a pilot receives an instruction from ATC which he cannot carry out, he should use the",
+            "options": {
+                "a": "Unable",
+                "b": "Negative",
+                "c": "Cancel instruction"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 338,
+            "question": "338. The point to which an aircraft is granted ATC clearance is the:",
+            "options": {
+                "a": "Limit point",
+                "b": "Clearance limit",
+                "c": "Point of No Return (PNR)"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 339,
+            "question": "339. What RT call would you make when you are ready to take off?",
+            "options": {
+                "a": "Ready for take off",
+                "b": "Request take off clearance",
+                "c": "Ready for departure."
+            },
+            "answer": "C"
+        },
+        {
+            "id": 340,
+            "question": "340. From which aeronautical communications service would you obtain automated broadcasts",
+            "options": {
+                "a": "ATC",
+                "b": "FIS",
+                "c": "ATIS"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 341,
+            "question": "341. You discover in your pre-flight planning that the air traffic service at your destination airfield",
+            "options": {
+                "a": "Information",
+                "b": "Tower",
+                "c": "Radio"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 342,
+            "question": "342. \u201cSQUAWK IDENT\u201d means:",
+            "options": {
+                "a": "Select the SSR transponder code to 2000",
+                "b": "Select the SSR transponder mode to \u2018ALT\u2019",
+                "c": "Operate the SSR transponder \u2018Special Position identification\u2019 feature"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 343,
+            "question": "343. Which of the following messages has the highest priority?",
+            "options": {
+                "a": "CAUTION, WORK IN PROGRESS ON THE TAXIWAY",
+                "b": "REPORT FINAL NUMBER 1",
+                "c": "REQUEST QDM"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 344,
+            "question": "344. A passenger demands that you take him to another aerodrome than your intended",
+            "options": {
+                "a": "7500",
+                "b": "7600",
+                "c": "7700"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 345,
+            "question": "345. The phrase to use when you want to say \u201cWait and I will call you\u201d is:",
+            "options": {
+                "a": "WAIT",
+                "b": "STANDBY",
+                "c": "WILCO"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 346,
+            "question": "346. What is the meaning of the phrase \u2019HOW DO YOU READ ME\u2019?",
+            "options": {
+                "a": "What is the readability of my request?",
+                "b": "How clearly can you hear and understand my transmission?",
+                "c": "I would like to request a radio check"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 347,
+            "question": "347. What is the correct phraseology of the phrase \u2018Annul the previously transmitted clearance\u2019",
+            "options": {
+                "a": "Negative, I say again",
+                "b": "Correction",
+                "c": "Cancel"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 348,
+            "question": "348. Frequency 121.725 MHz should be transmitted as:",
+            "options": {
+                "a": "ONE TWO ONE POINT SEVEN TOO FIFE",
+                "b": "WUN TOO WUN DAYSEEMAL SEVEN TOO FIFE megahertz",
+                "c": "WUN TOO WUN DAYSEEMAL SEVEN TOO FIFE"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 349,
+            "question": "349. On your initial call to the ATC, a pilot should pass:",
+            "options": {
+                "a": "The Aircraft Call Sign only",
+                "b": "The Aircraft Call Sign and type, departure and destination, position and altitude",
+                "c": "The Aircraft Call Sign and service required"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 350,
+            "question": "350. Under what circumstances would a conditional clearance be used to direct movements on an",
+            "options": {
+                "a": "When all aircraft and/or vehicles included in the clearance can be seen by the controller",
+                "b": "When air traffic movements are particularly dense, provided it is safe to do so",
+                "c": "When an aircraft not equipped with a radio is taking off or landing"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 351,
+            "question": "351. Which of the following is a correctly worded conditional clearance?",
+            "options": {
+                "a": "VT-ABC, behind the landing Air India A350, line up and wait behind",
+                "b": "VT-ABC, line up after the landing Air India A350"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 352,
+            "question": "352. Correct pronunciation for transmitting an altitude of 2500 is:",
+            "options": {
+                "a": "Two fife zero zero",
+                "b": "Two fife hundred",
+                "c": "Too Tousand fife hundred"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 353,
+            "question": "353. The nationality mark for Indian registered aircraft allotted by ITU is:",
+            "options": {
+                "a": "AT to AW",
+                "b": "VT",
+                "c": "VT, VU and U"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 354,
+            "question": "354. All taxi clearances contain a clearance limit.",
+            "options": {
+                "a": "Yes",
+                "b": "No",
+                "c": "Not under all circumstances"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 355,
+            "question": "355. Which of the following groups must be read back in full?",
+            "options": {
+                "a": "All messages from ATC and FIS, but not from Air-Ground Radio",
+                "b": "Clearance to land on or enter an active runway, back track, speed instructions",
+                "c": "Level instructions, Headings, VDF information and surface wind"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 356,
+            "question": "356. The frequency on which ATIS can be found is:",
+            "options": {
+                "a": "discrete VHF or VOR frequency",
+                "b": "discrete VHF only",
+                "c": "VOR frequency only"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 357,
+            "question": "357. When reporting a frequency, the use of the word \u201cDECIMAL\u201d can be omitted:",
+            "options": {
+                "a": "when there is no likelihood of confusion",
+                "b": "after the initial call",
+                "c": "never"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 358,
+            "question": "358. The best signals for VHF communications are obtained when the position of the aircraft is at:",
+            "options": {
+                "a": "high altitude at long range",
+                "b": "high altitude and in the vicinity of the aerodrome",
+                "c": "low altitude and short range"
+            },
+            "answer": "B"
+        },
+        {
+            "id": 359,
+            "question": "359. An ATIS broadcast can never be transmitted on:",
+            "options": {
+                "a": "the voice channel of an ILS localizer frequency",
+                "b": "the voice channel of a VOR frequency",
+                "c": "a separate discrete frequency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 359,
+            "question": "359. An ATIS broadcast can never be transmitted on:",
+            "options": {
+                "a": "the voice channel of an ILS localizer frequency",
+                "b": "the voice channel of a VOR frequency",
+                "c": "a separate discrete frequency"
+            },
+            "answer": "A"
+        },
+        {
+            "id": 360,
+            "question": "360. A \u2018TCAS-RA\u2019:",
+            "options": {
+                "a": "must only be followed after confirmation with ATC",
+                "b": "should be confirmed by visual contact before taking evasive action",
+                "c": "must be followed even if it conflicts with ATC instructions"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 361,
+            "question": "361. An Air Defence Clearance (ADC) is not required when:",
+            "options": {
+                "a": "planning a cross-country flight",
+                "b": "overflying Indian airspace but not landing in India",
+                "c": "flying within 5 NM from the aerodrome reference point up to 1000\u2019 AGL"
+            },
+            "answer": "C"
+        },
+        {
+            "id": 362,
+            "question": "362. An Air Defence Clearance (ADC) number for a non-scheduled domestic flight is valid for:",
+            "options": {
+                "a": "-15 mins to +45 mins of EOBT",
+                "b": "-15 mins to +3 hours of EOBT",
+                "c": "-15 mins to + 3 hours mins of ETD"
+            },
+            "answer": "B"
+        }
+    ]
+}
